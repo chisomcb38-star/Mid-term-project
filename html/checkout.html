@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout |chiswagss corneer</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+     <a href="index.html" class="logo">
+        CHISWAGSS<span>.</span>
+     </a>
+     <button class="menu-toggle">☰</button>
+     <nav class="nav-links">
+         <a href="index.html">Home</a>
+         <a href="about.html">About</a>
+         <a href="contact us.html">Contact</a>
+         <a href="checkout.html">
+            Cart <span class="cart-count">0</span>
+         </a>
+     </nav>
+  </header>
+  <main class="inner-page checkout-page">
+      <section class="page-intro compact">
+         <p class="eyebrow">ALMOST YOURS</p>
+         <h1>Checkout<span>.</span></h1>
+         <p>Complete your order below.</p>
+     </section>
+
+      <div class="checkout-layout">
+         <section>
+             <div class="checkout-panel">
+                 <h2>Your Shopping Cart</h2>
+                 <div id="cart-items"></div>
+                 <div id="empty-cart" hidden>
+                     Your cart is empty.
+                     <a href="index.html">Continue Shopping</a>
+                 </div>
+             </div>
+
+             <form id="checkout-form" class="checkout-panel">
+                  <h2>Delivery Information</h2>
+                  <label>Full Name</label>
+                  <input
+                     type="text"
+                     name="name"
+                     required>
+                  <label>Email Address</label>
+
+                 <input
+                     type="email"
+                     name="email"
+                     required>
+                 <label>Phone Number</label>
+
+                 <input
+                     type="tel"
+                     name="phone"
+                     required>
+                 <label>Delivery Address</label>
+
+                 <textarea
+                     name="address"
+                     rows="3"
+                     required>
+                 </textarea>
+                 <label>City</label>
+
+                 <input
+                     type="text"
+                     name="city"
+                     required>
+                 <label>Country</label>
+
+                 <input
+                     type="text"
+                     name="country"
+                     value="Nigeria"
+                     required>
+
+                 <h2 class="payment-title">
+                     Payment Options
+                 </h2>
+                 
+                 <label class="payment-option">
+                     <input
+                         type="radio"
+                         name="payment"
+                         value="card"
+                         checked>
+
+                     <span>
+                         <strong>Card Payment</strong>
+                         <small>Debit or credit card</small>
+                     </span>
+                 </label>
+
+                  <label class="payment-option">
+                      <input
+                         type="radio"
+                         name="payment"
+                         value="transfer">
+
+                      <span>
+                         <strong>Bank Transfer</strong>
+                         <small>Pay through bank transfer</small>
+                      </span>
+                 </label>
+
+                 <label class="payment-option">
+                     <input
+                         type="radio"
+                         name="payment"
+                         value="cod">
+
+                     <span>
+                        <strong>Pay on Delivery</strong>
+                        <small>Pay when your order arrives</small>
+                     </span>
+                 </label>
+
+
+                 <p class="secure-note">
+                     Demo checkout only. No real payment is processed.
+                 </p>
+
+                 <button
+                     type="submit"
+                     class="btn btn-dark full-btn"
+                     id="place-order">
+                     Place Order →
+                 </button>
+
+                 <p id="checkout-feedback"></p>
+             </form>
+         </section>
+
+
+          <aside class="checkout-panel order-summary">
+             <h2>Order Summary</h2>
+             <div class="summary-line">
+                 <span>Subtotal</span>
+                 <strong id="subtotal">$0.00</strong>
+             </div>
+
+              <div class="summary-line">
+                 <span>Delivery</span>
+                 <strong id="delivery">$5.00</strong>
+             </div>
+
+             <div class="summary-line total-line">
+                 <span>Total</span>
+
+                 <strong id="grand-total">$5.00</strong>
+             </div>
+          </aside>
+     </div>
+  </main>
+
+
+  <footer class="site-footer">
+     <h2>CHISWAGSS<span>.</span></h2>
+     <p>Thank you for shopping with us.</p>
+  </footer>
+</body>
+</html>
